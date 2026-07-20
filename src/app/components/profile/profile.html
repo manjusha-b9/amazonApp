@@ -1,0 +1,55 @@
+<h2>My Profile</h2>
+
+<div class="profile-container">
+
+    <label for="name">Name</label>
+
+    <input
+        id="name"
+        type="text"
+        [(ngModel)]="user.name"
+        [readonly]="!isEdit">
+
+    <label for="email">Email</label>
+
+    <input
+        id="email"
+        type="email"
+        [(ngModel)]="user.email"
+        [readonly]="!isEdit">
+
+    <label for="phone">Phone</label>
+
+    <input
+        id="phone"
+        type="text"
+        [(ngModel)]="user.phone"
+        [readonly]="!isEdit">
+
+    <label for="address">Address</label>
+
+    <textarea
+        id="address"
+        [(ngModel)]="user.address"
+        [readonly]="!isEdit">
+    </textarea>
+
+    @if(!isEdit){
+
+        <button
+            class="edit-btn"
+            (click)="editProfile()">
+            Edit Profile
+        </button>
+
+    } @else {
+
+        <button
+            class="update-btn"
+            (click)="updateProfile()">
+            Update Profile
+        </button>
+
+    }
+
+</div>

@@ -1,0 +1,55 @@
+<div class="container">
+
+    <h2>Add Product</h2>
+
+    <form #productForm="ngForm" (ngSubmit)="addProduct()">
+<label for="name">name : </label>
+        <input id="name"
+            type="text"
+            name="name"
+            [(ngModel)]="product.name"
+            placeholder="Product Name"
+            required>
+<label for="category">Category : </label>
+        <input id="name"
+            type="text"
+            name="category"
+            [(ngModel)]="product.category"
+            placeholder="Category"
+            required>
+<label for="description">Description : </label>
+        <textarea for="description"
+            name="description"
+            [(ngModel)]="product.description"
+            placeholder="Description"
+            required>
+        </textarea>
+<label for="price">Price : </label>
+        <input id="price"
+            type="number"
+            name="price"
+            [(ngModel)]="product.price"
+            placeholder="Price"
+            required>
+<label for="stock">Stock : </label>
+        <input id="stock"
+            type="number"
+            name="stock"
+            [(ngModel)]="product.stock"
+            placeholder="Stock"
+            required>
+<label for="image">Image : </label>
+        <input
+            type="text"
+            name="image"
+            [(ngModel)]="product.image"
+            placeholder="Image Path (/images/phone.jpg)"
+            required>
+
+        <button type="submit" [disabled]="productForm.invalid">
+            Add Product
+        </button>
+
+    </form>
+
+</div>

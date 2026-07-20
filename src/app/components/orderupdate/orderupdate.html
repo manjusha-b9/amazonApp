@@ -1,0 +1,22 @@
+<h2>Update Order</h2>
+
+<p><strong>Order ID:</strong> {{ orderId }}</p>
+<label for="status">Status </label>
+
+<select [(ngModel)]="status" id="status">
+    <option value="Pending">Pending</option>
+    <option value="Processing">Processing</option>
+    <option value="Shipped">Shipped</option>
+    <option value="Delivered">Delivered</option>
+    <option value="Cancelled">Cancelled</option>
+</select>
+
+<div class="button-container">
+    <button (click)="updateStatus()">
+        Update Status
+    </button>
+
+    <button (click)="cancelOrder()">
+        Cancel Order
+    </button>
+</div>

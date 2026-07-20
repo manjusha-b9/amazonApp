@@ -1,0 +1,55 @@
+<h2>Products</h2>
+
+<div class="toolbar">
+
+    <input
+        type="text"
+        placeholder="Search Product"
+        [(ngModel)]="searchText"
+        (input)="searchProducts()">
+
+    <select
+        [(ngModel)]="selectedCategory"
+        (change)="filterCategory()">
+
+        @for(category of categories; track category){
+
+        <option [value]="category">
+            {{category}}
+        </option>
+
+        }
+
+    </select>
+
+</div>
+
+<div class="products">
+
+@for(product of filteredProducts; track product.productId){
+
+<div class="card">
+
+    <img [src]="product.image" 
+    [alt]="product.name"
+    width="150" height="150">
+
+    <h3>{{product.name}}</h3>
+
+    <p>Category : {{product.category}}</p>
+
+    <p>Price : ₹{{product.price}}</p>
+
+    <button (click)="addToCart(product)">
+        Add To Cart
+    </button>
+
+    <a [routerLink]="['/productdetails', product.productId]">
+        View Details
+    </a>
+
+</div>
+
+}
+
+</div>

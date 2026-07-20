@@ -1,0 +1,65 @@
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin: 20px 0;
+}
+
+.order-table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.order-table th,
+.order-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+.order-table th {
+    background-color: #007bff;
+    color: white;
+}
+
+.order-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.order-table tr:hover {
+    background-color: #e9ecef;
+}
+
+.status-btn,
+.update-btn {
+    text-decoration: none;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.status-btn {
+    background-color: #28a745;
+}
+
+.status-btn:hover {
+    background-color: #218838;
+}
+
+.update-btn {
+    background-color: #ff9800;
+}
+
+.update-btn:hover {
+    background-color: #e68900;
+}
+
+.no-orders {
+    text-align: center;
+    color: red;
+    font-size: 18px;
+    margin-top: 30px;
+}

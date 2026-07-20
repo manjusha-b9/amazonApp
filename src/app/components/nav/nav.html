@@ -1,0 +1,46 @@
+<nav class="navbar">
+
+    <div class="logo">
+        <a routerLink="/">Amazon App</a>
+    </div>
+
+    <ul class="nav-links">
+
+        <li>
+            <a routerLink="/home" routerLinkActive="active">Home</a>
+        </li>
+
+        <li>
+            <a routerLink="/product" routerLinkActive="active">Products</a>
+        </li>
+
+        <li>
+            <a routerLink="/listproducts" routerLinkActive="active">Product List</a>
+        </li>
+        <li>
+            <a routerLink="/cart" routerLinkActive="active">Cart</a>
+        </li>
+        <li>
+            <a routerLink="/order" routerLinkActive="active">Order</a>
+        </li>
+        <li>
+            <a routerLink="/profile" routerLinkActive="active">Profile</a>
+        </li>
+@if(!isLoggedIn){
+    <li>
+        <a routerLink="/login">Login</a>
+        </li>
+        <!-- <li>
+            <a routerLink="/register">Register </a>
+        </li> -->
+}
+   @if(isLoggedIn) {
+    <li> 
+        <a href="#" (click)="LogOut();$event.preventDefault()">Logout</a>
+    </li>
+   }   
+
+    </ul>
+
+</nav>
+

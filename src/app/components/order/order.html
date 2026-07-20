@@ -1,0 +1,51 @@
+<h2>My Orders</h2>
+
+@if (orders.length > 0) {
+
+<table class="order-table">
+
+    <tr>
+        <th>Order Id</th>
+        <th>Product</th>
+        <th>Quantity</th>
+        <th>Total Price</th>
+        <th>Status</th>
+        <th>Date</th>
+        <th>Track</th>
+        <th>Update</th>
+    </tr>
+
+    @for (order of orders; track order.orderId) {
+
+    <tr>
+        <td>{{ order.orderId }}</td>
+        <td>{{ order.productName }}</td>
+        <td>{{ order.quantity }}</td>
+        <td>₹{{ order.totalPrice }}</td>
+        <td>{{ order.status }}</td>
+        <td>{{ order.orderDate | date:'dd-MM-yyyy' }}</td>
+
+        <td>
+            <a class="status-btn"
+               [routerLink]="['/orderstatus', order.orderId]">
+                Status
+            </a>
+        </td>
+
+        <td>
+            <a class="update-btn"
+               [routerLink]="['/orderupdate', order.orderId]">
+                Update
+            </a>
+        </td>
+    </tr>
+
+    }
+
+</table>
+
+} @else {
+
+<p class="no-orders">No orders found.</p>
+
+}

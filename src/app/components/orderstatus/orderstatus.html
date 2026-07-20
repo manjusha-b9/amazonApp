@@ -1,0 +1,30 @@
+<h2>Track Order Status</h2>
+<!-- <label for="number">OrderId : </label>
+<input id="number"
+    type="number"
+    placeholder="Enter Order ID"
+    [(ngModel)]="orderId">
+
+<button (click)="searchOrder()">
+    Search
+</button> -->
+
+@if(order){
+
+<hr>
+
+<div class="order-card">
+
+    <p><b>Order ID:</b> {{order.orderId}}</p>
+
+    <p><b>Product:</b> {{order.productName}}</p>
+
+    <p><b>Status:</b> {{order.status}}</p>
+
+    <p><b>Total:</b> ₹{{order.totalPrice}}</p>
+
+    <p><b>Date:</b> {{order.orderDate | date:'dd-MM-yyyy'}}</p>
+
+</div>
+
+}

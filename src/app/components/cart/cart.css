@@ -1,0 +1,133 @@
+/* cart.css */
+
+:host {
+    display: block;
+    padding: 30px;
+    background: #f5f5f5;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+th {
+    background: #0d6efd;
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+}
+
+td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f8f9fa;
+}
+
+/* Quantity Buttons */
+.qty {
+    display: inline-block;
+    width: 35px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+td button {
+    padding: 6px 12px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+/* + and - buttons */
+td button:first-child,
+td button:nth-child(3) {
+    background: #0d6efd;
+    color: white;
+}
+
+td button:first-child:hover,
+td button:nth-child(3):hover {
+    background: #0b5ed7;
+}
+
+/* Remove button */
+td button:last-child {
+    background: #dc3545;
+    color: white;
+}
+
+td button:last-child:hover {
+    background: #bb2d3b;
+}
+
+/* Grand Total Row */
+tr:last-child {
+    background: #f1f1f1;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Buy Button */
+.buy-btn {
+    display: block;
+    width: 220px;
+    margin: 25px auto;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #28a745;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.buy-btn:hover {
+    background: #218838;
+}
+
+/* Empty Cart */
+.empty-cart {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+    font-size: 24px;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+    table{
+        width:100%;
+        font-size:14px;
+    }
+
+    th,
+    td{
+        padding:10px;
+    }
+
+    .buy-btn{
+        width:90%;
+    }
+}

@@ -1,0 +1,36 @@
+<h2>Edit Product</h2>
+
+<form (ngSubmit)="updateProduct()">
+<label for="name">Name : </label>
+    <input id="name"
+        [(ngModel)]="product.name"
+        name="name">
+<label for="category">Category : </label>
+    <input id="category"
+        [(ngModel)]="product.category"
+        name="category">
+<label for="description">Description : </label>
+    <textarea id="description"
+        [(ngModel)]="product.description"
+        name="description">
+    </textarea>
+<label for="price">Price : </label>
+    <input id="price"
+        type="number"
+        [(ngModel)]="product.price"
+        name="price">
+<label for="stock">stock : </label>
+    <input
+        type="number"
+        [(ngModel)]="product.stock"
+        name="stock">
+<label for="image">image : </label>
+    <input
+        [(ngModel)]="product.image"
+        name="image">
+
+    <button type="submit">
+        Update Product
+    </button>
+
+</form>
